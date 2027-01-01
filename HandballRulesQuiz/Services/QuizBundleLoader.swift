@@ -20,6 +20,7 @@ private struct PlatformRulesManifest: Decodable {
     let bundles: [String: String]?
 }
 
+@MainActor
 final class QuizBundleLoader {
     static let defaultAPIBase = "https://hk-handball-data-api.hkhandball.workers.dev"
     private static let syncedShaDefaultsKey = "HandballRulesQuiz.PlatformRulesSha.v1"
